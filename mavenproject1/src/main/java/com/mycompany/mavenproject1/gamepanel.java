@@ -23,7 +23,6 @@ public class gamepanel extends JPanel implements ActionListener{
     Timer timer;
     Random random;
     gamepanel(){
-        //hahahahaha
         random = new Random();
         this.setPreferredSize(new Dimension(SCREEN_WIDTH,SCREEN_HEIGHT));
         this.setBackground(new Color(153, 102, 0));
